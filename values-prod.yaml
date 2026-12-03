@@ -1,5 +1,5 @@
 deployment:
-    replicaCount: 3
+    replicaCount: 6
     changeCause: "moving to 1.29.7"
     imageversion: "latest"
 
