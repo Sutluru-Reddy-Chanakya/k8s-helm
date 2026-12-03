@@ -4,4 +4,4 @@ deployment:
     imageversion: "latest"
 
 service:
-  type: loadBalancer
+  type: LoadBalancer
