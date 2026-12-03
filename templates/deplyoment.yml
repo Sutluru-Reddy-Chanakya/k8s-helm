@@ -9,9 +9,9 @@ metadata:
     tier: frontend
     component: frontend
   annotations:
-    kubernetes.io/change-cause: "{{ .Values.deployment.changeCause }}"
+    kubernetes.io/change-cause: {{ .Values.deployment.changeCause }}
 spec:
-  replicas: "{{ .Values.deployment.replicaCount }}"
+  replicas: {{ .Values.deployment.replicaCount }}
   selector:
     # using these labels replica set selects the pod
     matchLabels:
@@ -30,6 +30,6 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: nginx:"{{ .Values.deployment.imageversion }}"
+        image: nginx:{{ .Values.deployment.imageversion }
 
 
