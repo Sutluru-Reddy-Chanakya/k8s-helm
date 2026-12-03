@@ -1,0 +1,7 @@
+deployment:
+    replicaCount: 3
+    changeCause: "moving to 1.29.7"
+    imageversion: "latest"
+
+service:
+  type: loadBalancer
